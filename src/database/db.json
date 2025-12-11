@@ -1,0 +1,50 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "user": "admin",
+      "password": "123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "user": "yola",
+      "password": "1234",
+      "role": "user"
+    },
+    {
+      "id": "c093",
+      "user": "user1",
+      "password": "123",
+      "role": "user"
+    },
+    {
+      "id": "7cb2",
+      "user": "user2",
+      "password": "wljf3c",
+      "role": "user"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Áo thun"
+    },
+    {
+      "id": 2,
+      "name": "Giày dép"
+    },
+    {
+      "id": 3,
+      "name": "super3"
+    },
+    {
+      "id": 4,
+      "name": "oafsdid"
+    },
+    {
+      "id": 5,
+      "name": "setret"
+    }
+  ]
+}
